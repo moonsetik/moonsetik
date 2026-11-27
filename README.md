@@ -1,86 +1,80 @@
 
 # Egor Nikolenko
-### Backend Software Engineer
+### Backend Software Engineer | C++ Focus
 
-I am a Backend Software Engineer focused on building reliable, scalable, and high-performance applications.
+I am a Backend Software Engineer specializing in C++, high-performance software development, systems programming, and backend architecture.
 
-My primary programming languages are Java, C#, and C++. I am interested in backend architecture, API development, databases, multithreading, and software performance optimization.
+C++ is my primary programming language. I focus on modern C++ standards, memory management, allocator mechanics, multithreading, and performance optimization.
 
-My background in C++ provides me with a strong understanding of memory management, algorithms, data structures, and low-level programming. I apply this knowledge to developing efficient and maintainable backend systems.
+I also develop applications using Java and C# (.NET), expanding my expertise in backend development, REST APIs, databases, and application architecture.
+
+I prioritize clean architecture, maintainable code, efficient algorithms, and engineering best practices.
 
 ---
 
 ## ⚙️ Technical Stack
 
-**🔹 Programming Languages**
-* Java
-* C# (.NET)
-* C++ (C++11/14/17/20)
-* SQL
+**🔹 Core Stack — C++**
+* **Languages and Standards:** C++ (C++11/14/17/20)
+* **Systems Programming:** Memory Management, Allocators, RAII, Multithreading
+* **Computer Science:** Algorithms and Data Structures, OOP
+* **Software Engineering:** Design Patterns, Refactoring, Profiling, Code Optimization
+* **Libraries and Tools:** STL, CMake, Git, GitHub, Visual Studio
 
 **🔹 Backend Development**
-* REST API
-* CRUD Operations
-* Client-Server Architecture
-* Relational Databases
-* PostgreSQL, MySQL
-* API Testing (Postman)
+* **Languages:** Java, C#
+* **Technologies:** .NET, REST API, CRUD
+* **Architecture:** Client-Server Architecture, Clean Architecture Principles
+* **Databases:** SQL, PostgreSQL, MySQL
+* **API Testing:** Postman
 
-**🔹 Software Engineering**
-* Object-Oriented Programming
-* Algorithms and Data Structures
-* Design Patterns
-* Multithreading and Concurrency
-* Clean Architecture Principles
-* Refactoring and Code Optimization
-* Memory Management
-
-**🔹 Tools and Technologies**
-* Git, GitHub
-* CMake, STL
-* Visual Studio
-* Qt
-* OpenGL, GLSL
+**🔹 Additional Technologies**
+* **GUI and Desktop:** Qt, Qt Widgets
+* **Computer Graphics:** OpenGL, GLSL
+* **Graphics Programming:** Programmable Pipeline, Shader Programming, Per-Pixel Lighting
 
 ---
 
 ## 💻 Selected Projects
 
-**🔗 REST API Server**
-*Developed a backend application for entity management.*
-* Implemented REST API endpoints and CRUD operations.
-* Performed endpoint testing and response validation.
-* Focused on maintainable application structure.
-* *Stack: C#, .NET, Postman.*
+**🌐 Polyaris**
 
-**☕ Java Applications**
-*Developed software projects using Java.*
-* Applied object-oriented programming principles.
-* Focused on application architecture, code quality, and maintainability.
-* *Stack: Java.*
+**📝 Text Editor**
+*Developed a desktop text editor using modern C++ and Qt.*
+* Implemented text file creation, opening, editing, and saving.
+* Added UTF-8 and Unicode support, including Cyrillic characters.
+* Implemented UTF-8 BOM and LF/CRLF line ending preservation.
+* Added keyboard shortcuts and unsaved change protection.
+* *Stack: C++17, Qt Widgets, Visual Studio.*
 
 **📦 Data Structure Visualizer**
 *Developed custom STL-like containers with optimized memory management.*
 * Implemented custom data structures and allocator-based memory management.
-* Created an interactive GUI for visualizing algorithms and container mechanics.
+* Created an interactive GUI for visualizing algorithms and internal container mechanics.
 * *Stack: C++, STL, Qt.*
 
-**📝 Desktop Text Editor**
-*Developed a desktop application for working with text files.*
-* Implemented basic text editing and file management functionality.
-* Used Qt for graphical user interface development.
-* *Stack: C++, Qt.*
-
-**🧊 3D Graphics Application**
-*Implemented a programmable graphics pipeline.*
-* Developed an OBJ file parser and GLSL shaders.
-* Implemented dynamic lighting, collision detection, and camera switching.
+**🧊 3D Graphics Application with Dynamic Lighting**
+*Implemented a programmable graphics pipeline from scratch.*
+* Developed an OBJ file parser and GLSL shaders for per-pixel lighting using the Phong lighting model.
+* Implemented dynamic texturing, follow-chain movement physics, collision detection, and camera switching.
 * *Stack: C++, OpenGL, GLSL.*
 
 **📊 Cross-platform Desktop Utilities**
 *Developed tools for tabular data processing and batch image conversion.*
-* Configured a cross-platform build system.
+* Configured a cross-platform build and automation system.
 * *Stack: C++, CMake.*
+
+**🔗 REST API Server**
+*Developed a backend application for entity management.*
+* Implemented REST API endpoints and a complete set of CRUD operations.
+* Performed endpoint testing and response validation.
+* *Stack: C#, .NET, Postman.*
+
+**☕ Java Applications**
+*Developed software projects using Java.*
+* Applied object-oriented programming and software engineering principles.
+* Focused on code maintainability and application architecture.
+* *Stack: Java.*
 
 ---
 
@@ -88,8 +82,9 @@ My background in C++ provides me with a strong understanding of memory managemen
 
 * 🎓 Specialized training in the "C++ Developer" program by Yandex.
 * 🧠 Regular algorithmic problem-solving on LeetCode.
-* 🔍 Exploring backend architecture, design patterns, and system design.
-* 📚 Studying open-source projects and software engineering best practices.
+* 🔍 Analyzing the architecture and source code of large-scale open-source projects.
+* ⚙️ Exploring modern C++, systems programming, and performance optimization.
+* 📚 Expanding expertise in backend development and system design.
 
 ---
 
