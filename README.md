@@ -2,13 +2,13 @@
 # Egor Nikolenko
 ### Backend Software Engineer | C++ Focus
 
-I am a Backend Software Engineer specializing in C++, high-performance software development, systems programming, and backend architecture.
+I am a Backend Software Engineer focused on high-performance software development, systems programming, and backend architecture.
 
-C++ is my primary programming language. I focus on modern C++ standards, memory management, allocator mechanics, multithreading, and performance optimization.
+C++ is my primary programming language. I specialize in modern C++, memory management, allocator mechanics, multithreading, and performance optimization.
 
-I also develop applications using Java and C# (.NET), expanding my expertise in backend development, REST APIs, databases, and application architecture.
+I also develop applications using Java and C# (.NET), expanding my expertise in backend development, API design, databases, and application architecture.
 
-I prioritize clean architecture, maintainable code, efficient algorithms, and engineering best practices.
+I prioritize clean architecture, maintainable code, efficient algorithms, and software engineering best practices.
 
 ---
 
@@ -19,7 +19,7 @@ I prioritize clean architecture, maintainable code, efficient algorithms, and en
 * **Systems Programming:** Memory Management, Allocators, RAII, Multithreading
 * **Computer Science:** Algorithms and Data Structures, OOP
 * **Software Engineering:** Design Patterns, Refactoring, Profiling, Code Optimization
-* **Libraries and Tools:** STL, CMake, Git, GitHub, Visual Studio
+* **Libraries and Tools:** STL, CMake, Visual Studio
 
 **🔹 Backend Development**
 * **Languages:** Java, C#
@@ -29,23 +29,22 @@ I prioritize clean architecture, maintainable code, efficient algorithms, and en
 * **API Testing:** Postman
 
 **🔹 Additional Technologies**
-* **GUI and Desktop:** Qt, Qt Widgets
+* **Desktop Development:** Qt, Qt Widgets
+* **Mobile Development:** Java, Android SDK
 * **Computer Graphics:** OpenGL, GLSL
-* **Graphics Programming:** Programmable Pipeline, Shader Programming, Per-Pixel Lighting
+* **Build and Automation:** CMake, PowerShell
+* **Version Control:** Git, GitHub
 
 ---
 
 ## 💻 Selected Projects
 
-**🌐 Polyaris**
-
 **📝 Text Editor**
 *Developed a desktop text editor using modern C++ and Qt.*
 * Implemented text file creation, opening, editing, and saving.
-* Added UTF-8 and Unicode support, including Cyrillic characters.
-* Implemented UTF-8 BOM and LF/CRLF line ending preservation.
-* Added keyboard shortcuts and unsaved change protection.
-* *Stack: C++17, Qt Widgets, Visual Studio.*
+* Designed a graphical user interface using Qt Widgets.
+* Focused on maintainable architecture and further extensibility.
+* *Stack: C++, Qt, Visual Studio.*
 
 **📦 Data Structure Visualizer**
 *Developed custom STL-like containers with optimized memory management.*
@@ -53,28 +52,32 @@ I prioritize clean architecture, maintainable code, efficient algorithms, and en
 * Created an interactive GUI for visualizing algorithms and internal container mechanics.
 * *Stack: C++, STL, Qt.*
 
+**🧭 Polaris — Personal Planner**
+*Developed a native offline personal planner for Android.*
+* Implemented task management, recurring tasks, automatic task rollover, calendar events, and configurable reminders.
+* Developed a note management system with multiple note types, search, and pinning.
+* Implemented local data storage and an interactive Android home screen widget.
+* Created an automated APK build, signing, and verification pipeline.
+* Implemented logic checks for core application functionality.
+* *Stack: Java, Android SDK, JDK 21, PowerShell.*
+
 **🧊 3D Graphics Application with Dynamic Lighting**
 *Implemented a programmable graphics pipeline from scratch.*
-* Developed an OBJ file parser and GLSL shaders for per-pixel lighting using the Phong lighting model.
+* Developed a custom OBJ file parser and GLSL shaders for per-pixel lighting using the Phong lighting model.
 * Implemented dynamic texturing, follow-chain movement physics, collision detection, and camera switching.
 * *Stack: C++, OpenGL, GLSL.*
-
-**📊 Cross-platform Desktop Utilities**
-*Developed tools for tabular data processing and batch image conversion.*
-* Configured a cross-platform build and automation system.
-* *Stack: C++, CMake.*
 
 **🔗 REST API Server**
 *Developed a backend application for entity management.*
 * Implemented REST API endpoints and a complete set of CRUD operations.
 * Performed endpoint testing and response validation.
+* Focused on maintainable server-side application structure.
 * *Stack: C#, .NET, Postman.*
 
-**☕ Java Applications**
-*Developed software projects using Java.*
-* Applied object-oriented programming and software engineering principles.
-* Focused on code maintainability and application architecture.
-* *Stack: Java.*
+**📊 Cross-platform Desktop Utilities**
+*Developed tools for tabular data processing and batch image conversion.*
+* Configured a cross-platform build and automation system.
+* *Stack: C++, CMake.*
 
 ---
 
@@ -84,7 +87,7 @@ I prioritize clean architecture, maintainable code, efficient algorithms, and en
 * 🧠 Regular algorithmic problem-solving on LeetCode.
 * 🔍 Analyzing the architecture and source code of large-scale open-source projects.
 * ⚙️ Exploring modern C++, systems programming, and performance optimization.
-* 📚 Expanding expertise in backend development and system design.
+* 📚 Expanding expertise in backend development, software architecture, and system design.
 
 ---
 
